@@ -1,133 +1,111 @@
 import { useState } from 'react';
-import { MessageCircle, Menu, X, LayoutDashboard, FolderKanban, Users, Briefcase } from 'lucide-react';
-
-import { Sidebar } from './components/Sidebar';
-import { ClientDashboard } from './components/ClientDashboard';
-import { ClientSnapshot } from './components/ClientSnapshot';
 import { ResourcesList } from './components/ResourcesList';
+import { MessageCircle, Menu, X, LayoutDashboard, FolderKanban } from 'lucide-react';
+import { Sidebar } from './components/Sidebar';
 import { ProjectsList } from './components/ProjectsList';
 import { ProjectsDashboard } from './components/ProjectsDashboard';
 import { ProjectSnapshot } from './components/ProjectSnapshot';
-import { ResourceProfile } from './components/ResourceProfile';
-import { ResourceDashboard } from './components/ResourceDashboard';
-import { ResourceProjectsModal } from './components/ResourceProjectsModal';
-import { TechnologyResourcesModal } from './components/TechnologyResourcesModal';
-import { CertificationResourcesModal } from './components/CertificationResourcesModal';
-import { ResourceMetricsModal } from './components/ResourceMetricsModal';
-import DefectsDashboard from './components/DefectsDashboard';
 // import { Chatbot } from './components/Chatbot';
 import { DashboardMetricsView } from './components/DashboardMetricsView';
-import { DeliveryDashboard } from './components/DeliveryDashboard';
 
 type View =
   | 'dashboard'
-  | 'delivery'
-  | 'clients'
-  | 'resources'
   | 'projects'
-  | 'defects'
-  | 'project-snapshot'
-  | 'resource-profile'
-  | 'client-details';
+  | 'project-snapshot';
 
-interface ModalState {
-  type: 'projects' | 'technology' | 'certification' | 'metrics' | null;
-  data: {
-    resourceId?: string;
-    resourceName?: string;
-    technologyId?: string;
-    technologyName?: string;
-    certificationId?: string;
-    certificationName?: string;
-  };
-}
+// interface ModalState {
+//   type: 'projects' | 'technology' | 'certification' | 'metrics' | null;
+//   data: {
+//     resourceId?: string;
+//     resourceName?: string;
+//     technologyId?: string;
+//     technologyName?: string;
+//     certificationId?: string;
+//     certificationName?: string;
+//   };
+// }
 
 /** Bottom nav items shown on mobile */
 const bottomNavItems = [
   { id: 'dashboard', label: 'Home',      icon: LayoutDashboard },
   { id: 'projects',  label: 'Projects',  icon: FolderKanban    },
-  { id: 'resources', label: 'Resources', icon: Users            },
-  { id: 'clients',   label: 'Clients',   icon: Briefcase        },
 ];
 
 function isBottomActive(activeTab: string, itemId: string): boolean {
-  if (itemId === 'projects')  return activeTab === 'projects'  || activeTab === 'project-snapshot';
-  if (itemId === 'resources') return activeTab === 'resources' || activeTab === 'resource-profile';
-  if (itemId === 'clients')   return activeTab === 'clients'   || activeTab === 'client-details';
+  if (itemId === 'projects') {
+    return activeTab === 'projects' || activeTab === 'project-snapshot';
+  }
   return activeTab === itemId;
 }
 
 function App() {
   const [activeTab,         setActiveTab]         = useState<View>('dashboard');
   const [selectedProjectId, setSelectedProjectId] = useState<string | null>(null);
-  const [selectedResourceId,setSelectedResourceId]= useState<string | null>(null);
-  const [selectedClientId,  setSelectedClientId]  = useState<string | null>(null);
-  const [modalState,        setModalState]        = useState<ModalState>({ type: null, data: {} });
+  // const [selectedResourceId,setSelectedResourceId]= useState<string | null>(null);
+  // const [selectedClientId,  setSelectedClientId]  = useState<string | null>(null);
+ // const [modalState,        setModalState]        = useState<ModalState>({ type: null, data: {} });
   const [dashboardView,     setDashboardView]     = useState<'clients' | 'resources' | 'projects' | null>(null);
-  const [chatbotOpen,       setChatbotOpen]       = useState(false);
+ // const [chatbotOpen,       setChatbotOpen]       = useState(false);
   const [drawerOpen,        setDrawerOpen]        = useState(false);
 
   /* ── handlers ──────────────────────────────────────────────────────── */
   const handleTabChange = (tab: string) => {
-    setActiveTab(tab as View);
-    setDashboardView(null);
-  };
+  setActiveTab(tab as View);
+};
 
   const handleProjectClick = (projectId: string) => {
     setSelectedProjectId(projectId);
     setActiveTab('project-snapshot');
   };
 
-  const handleResourceClick = (resourceId: string) => {
-    setSelectedResourceId(resourceId);
-    setActiveTab('resource-profile');
-  };
+  // const handleResourceClick = (resourceId: string) => {
+  //   setSelectedResourceId(resourceId);
+  //   setActiveTab('resource-profile');
+  // };
 
-  const handleClientClick = (clientId: string) => {
-    setSelectedClientId(clientId);
-    setActiveTab('client-details');
-  };
+  // const handleClientClick = (clientId: string) => {
+  //   setSelectedClientId(clientId);
+  //   setActiveTab('client-details');
+  // };
 
   const handleBackToProjects = () => {
     setActiveTab('projects');
     setSelectedProjectId(null);
   };
 
-  const handleBackToClients = () => {
-    setActiveTab('clients');
-    setSelectedClientId(null);
-  };
+  // const handleBackToClients = () => {
+  //   setActiveTab('clients');
+  //   setSelectedClientId(null);
+  // };
 
-  const handleViewProjects = (resourceId: string, resourceName: string) => {
-    setModalState({ type: 'projects', data: { resourceId, resourceName } });
-  };
+  // const handleViewProjects = (resourceId: string, resourceName: string) => {
+  //   setModalState({ type: 'projects', data: { resourceId, resourceName } });
+  // };
 
-  const handleViewTechnology = (technologyId: string, technologyName: string) => {
-    setModalState({ type: 'technology', data: { technologyId, technologyName } });
-  };
+  // const handleViewTechnology = (technologyId: string, technologyName: string) => {
+  //   setModalState({ type: 'technology', data: { technologyId, technologyName } });
+  // };
 
-  const handleViewCertification = (certificationId: string, certificationName: string) => {
-    setModalState({ type: 'certification', data: { certificationId, certificationName } });
-  };
+  // const handleViewCertification = (certificationId: string, certificationName: string) => {
+  //   setModalState({ type: 'certification', data: { certificationId, certificationName } });
+  // };
 
-  const handleViewMetrics = (resourceId: string, resourceName: string) => {
-    setModalState({ type: 'metrics', data: { resourceId, resourceName } });
-  };
+  // const handleViewMetrics = (resourceId: string, resourceName: string) => {
+  //   setModalState({ type: 'metrics', data: { resourceId, resourceName } });
+  // };
 
-  const closeModal = () => setModalState({ type: null, data: {} });
+  // const closeModal = () => setModalState({ type: null, data: {} });
 
   /* ── page title for mobile top bar ────────────────────────────────── */
   const pageTitles: Record<string, string> = {
-    dashboard:        'Dashboard',
-    delivery:         'Delivery',
-    clients:          'Clients',
-    'client-details': 'Client Details',
-    resources:        'Resources',
-    'resource-profile': 'Resource Profile',
-    projects:         'Projects',
-    'project-snapshot': 'Project Details',
-    defects:          'Defects',
-  };
+  dashboard: 'Dashboard',
+  projects: 'Projects',
+  'project-snapshot': 'Project Details',
+};
+
+  // function handleResourceClick(resourceId: string): void {
+  //   throw new Error('Function not implemented.');
+  // }
 
   return (
     /* Root: flex row, full viewport, no overflow on the shell */
@@ -168,26 +146,19 @@ function App() {
 
         {/* ── Scrollable main content ──────────────────────────────────── */}
         {/* pb-20 on mobile = space for bottom nav; no extra padding on md+ */}
-        <main className={`flex-1 overflow-y-auto pb-20 md:pb-6 ${
-          activeTab === 'delivery'
-            ? '' // no padding — delivery dashboard fills edge-to-edge
-            : 'px-3 sm:px-6 lg:px-8 py-4 sm:py-6'
-        }`}>
+        <main className="flex-1 overflow-y-auto pb-20 md:pb-6 px-3 sm:px-6 lg:px-8 py-4 sm:py-6">
 
           {activeTab === 'dashboard' && (
             <>
               {!dashboardView && (
                 <DashboardMetricsView
-                  onClientClick={handleClientClick}
-                  onResourceClick={handleResourceClick}
-                  onProjectClick={handleProjectClick}
                 />
               )}
-              {dashboardView === 'clients' && (
+              {/* {dashboardView === 'clients' && (
                 <div className="mt-4">
                   <ClientDashboard onClientClick={handleClientClick} />
                 </div>
-              )}
+              )} */}
               {dashboardView === 'resources' && (
                 <div className="mt-4">
                   <ResourcesList />
@@ -201,7 +172,7 @@ function App() {
             </>
           )}
 
-          {activeTab === 'delivery' && <div className="h-full"><DeliveryDashboard /></div>}
+          {/* {activeTab === 'delivery' && <div className="h-full"><DeliveryDashboard /></div>}
 
           {activeTab === 'clients' && (
             <ClientDashboard onClientClick={handleClientClick} />
@@ -215,21 +186,20 @@ function App() {
               onViewCertification={handleViewCertification}
               onViewMetrics={handleViewMetrics}
             />
-          )}
+          )} */}
 
           {activeTab === 'projects' && (
             <ProjectsDashboard onProjectClick={handleProjectClick} />
           )}
 
-          {activeTab === 'project-snapshot' && selectedProjectId && (
+          {/* {activeTab === 'project-snapshot' && selectedProjectId && (
             <ProjectSnapshot
               projectId={selectedProjectId}
               onBack={handleBackToProjects}
-              onResourceClick={handleResourceClick}
             />
-          )}
+          )} */}
 
-          {activeTab === 'resource-profile' && selectedResourceId && (
+          {/* {activeTab === 'resource-profile' && selectedResourceId && (
             <ResourceProfile
               resourceId={selectedResourceId}
               onBack={() => {
@@ -250,9 +220,9 @@ function App() {
               onBack={handleBackToClients}
               onProjectClick={handleProjectClick}
             />
-          )}
+          )} */}
 
-          {activeTab === 'defects' && <DefectsDashboard />}
+          {/* {activeTab === 'defects' && <DefectsDashboard />} */}
         </main>
 
         {/* ── Mobile bottom navigation bar ────────────────────────────── */}
@@ -285,7 +255,7 @@ function App() {
         </nav>
       </div>
 
-      {modalState.type === 'projects' && modalState.data.resourceId && (
+      {/* {modalState.type === 'projects' && modalState.data.resourceId && (
         <ResourceProjectsModal
           resourceId={modalState.data.resourceId}
           resourceName={modalState.data.resourceName || ''}
@@ -317,7 +287,7 @@ function App() {
           resourceName={modalState.data.resourceName || ''}
           onClose={closeModal}
         />
-      )}
+      )} */}
 
       {/* {chatbotOpen && (
         <div className="hidden md:block fixed bottom-24 right-6 w-96 h-[600px] shadow-2xl rounded-xl overflow-hidden z-50">

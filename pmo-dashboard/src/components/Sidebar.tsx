@@ -1,5 +1,5 @@
 import React from 'react';
-import { LayoutDashboard, Users, Briefcase, FolderKanban, Bug, TrendingUp, X } from 'lucide-react';
+import { LayoutDashboard, FolderKanban, X } from 'lucide-react';
 
 interface NavItem {
   id: string;
@@ -19,19 +19,14 @@ interface SidebarProps {
 export const navItems: NavItem[] = [
   { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { id: 'projects',  label: 'Projects',  icon: FolderKanban  },
-  { id: 'resources', label: 'Resources', icon: Users          },
-  { id: 'clients',   label: 'Clients',   icon: Briefcase      },
-  { id: 'defects',   label: 'Defects',   icon: Bug            },
-  { id: 'delivery',  label: 'Delivery',  icon: TrendingUp     },
 ];
 
 export function isActiveTab(activeTab: string, itemId: string): boolean {
-  if (itemId === 'projects')  return activeTab === 'projects'  || activeTab === 'project-snapshot';
-  if (itemId === 'resources') return activeTab === 'resources' || activeTab === 'resource-profile';
-  if (itemId === 'clients')   return activeTab === 'clients'   || activeTab === 'client-details';
+  if (itemId === 'projects') {
+    return activeTab === 'projects' || activeTab === 'project-snapshot';
+  }
   return activeTab === itemId;
 }
-
 export function Sidebar({ activeTab, onTabChange, isOpen = false, onClose }: SidebarProps) {
   const [isHovered, setIsHovered] = React.useState(false);
 

@@ -32,7 +32,7 @@ interface DashboardMetricsViewProps {
 
 type TimeFilter = '3months' | '6months' | '9months' | 'all';
 
-export function DashboardMetricsView({ onClientClick, onResourceClick, onProjectClick }: DashboardMetricsViewProps) {
+export function DashboardMetricsView() {
   const today = new Date();
 
   const [timeFilter, setTimeFilter] = useState<TimeFilter>('3months');

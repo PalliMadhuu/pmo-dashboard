@@ -66,7 +66,6 @@ interface RiskIssue {
 export function ProjectSnapshot({
   projectId,
   onBack,
-  onResourceClick,
 }: {
   projectId: string;
   onBack: () => void;
