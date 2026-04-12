@@ -146,8 +146,7 @@ function App() {
 
         {/* ── Scrollable main content ──────────────────────────────────── */}
         {/* pb-20 on mobile = space for bottom nav; no extra padding on md+ */}
-        <main className="flex-1 overflow-y-auto pb-20 md:pb-6 px-3 sm:px-6 lg:px-8 py-4 sm:py-6">
-
+<main className="flex-1 overflow-y-auto pb-20 md:pb-6 px-3 sm:px-6 lg:px-8">
           {activeTab === 'dashboard' && (
             <>
               {!dashboardView && (
@@ -192,12 +191,12 @@ function App() {
             <ProjectsDashboard onProjectClick={handleProjectClick} />
           )}
 
-          {/* {activeTab === 'project-snapshot' && selectedProjectId && (
+          {activeTab === 'project-snapshot' && selectedProjectId && (
             <ProjectSnapshot
               projectId={selectedProjectId}
               onBack={handleBackToProjects}
             />
-          )} */}
+          )}
 
           {/* {activeTab === 'resource-profile' && selectedResourceId && (
             <ResourceProfile

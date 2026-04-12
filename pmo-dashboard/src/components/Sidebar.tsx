@@ -73,7 +73,7 @@ export function Sidebar({ activeTab, onTabChange, isOpen = false, onClose }: Sid
       {/* ── MOBILE: full-width drawer (hidden on md+) ─────────────────── */}
       {/* Backdrop */}
       <div
-        className={`fixed inset-0 bg-black/50 z-40 transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 bg-black/50 z-[60] transition-opacity duration-300 md:hidden ${
           isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
         onClick={onClose}
@@ -82,7 +82,7 @@ export function Sidebar({ activeTab, onTabChange, isOpen = false, onClose }: Sid
 
       {/* Drawer panel */}
       <aside
-        className={`fixed top-0 left-0 h-full w-72 bg-[#394253] text-white z-50 flex flex-col
+        className={`fixed top-0 left-0 h-full w-72 bg-[#394253] text-white z-[70] flex flex-col
           transition-transform duration-300 ease-in-out md:hidden
           ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}
       >

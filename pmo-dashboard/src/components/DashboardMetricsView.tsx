@@ -313,8 +313,8 @@ export function DashboardMetricsView() {
 
   return (
     <div>
-      <div className="sticky top-0 z-20 bg-white mb-6 -mx-3 sm:-mx-6 lg:-mx-8 -mt-4 sm:-mt-6 px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6 pb-4 border-b border-gray-100 shadow-sm flex items-center justify-between">
-        <div className="flex items-center gap-4">
+<div className="sticky top-0 z-10 bg-white mb-6 -mx-3 sm:-mx-6 lg:-mx-8 px-3 sm:px-6 lg:px-8 py-3 border-b border-gray-200 shadow-md flex items-center justify-between">
+          <div className="flex items-center gap-4">
           <select
             value={timeFilter}
             onChange={(e) => setTimeFilter(e.target.value as TimeFilter)}
@@ -366,7 +366,8 @@ export function DashboardMetricsView() {
 
       {hasDateRange && (
         <>
-          <section className="mb-8 mt-8">
+        <div className="pt-4">
+          <section className="mb-8">
             <h2 className="text-2xl font-bold mb-6" style={{ color: '#394253' }}>
               Summary Metrics
             </h2>
@@ -451,9 +452,10 @@ export function DashboardMetricsView() {
               )}
             </>
           )}
+          </div>
         </>
       )}
-
+      
       <MetricDrillDownModal
         isOpen={modalOpen}
         onClose={() => setModalOpen(false)}
