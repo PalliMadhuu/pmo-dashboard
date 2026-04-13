@@ -66,6 +66,9 @@ export function DashboardMetricsView({ onClientClick, onResourceClick, onProject
     resourcePool: 0,
   });
 
+  const [clientCount, setClientCount] = useState(0);
+  const [projectCount, setProjectCount] = useState(0);
+
   useEffect(() => {
     updateDateRange();
   }, [timeFilter, useCurrentDate]);
@@ -199,21 +202,22 @@ export function DashboardMetricsView({ onClientClick, onResourceClick, onProject
         defects: { current: defectsCurrent, change: defectsChange },
       });
 
-      // Fetch resource counts by billable status
-      const { data: resources } = await supabase
-        .from('resources_extended')
-        .select('billable_status');
-
-      if (resources) {
-        const onboarded = resources.filter(r => r.billable_status === 'Onboarded').length;
-        const reserves = resources.filter(r => r.billable_status === 'Reserves').length;
-        const resourcePool = resources.filter(r => r.billable_status === 'Resource Pool').length;
-        setResourceCounts({
-          total: resources.length,
-          onboarded,
-          reserves,
-          resourcePool,
-        });
+      // Fetch summary from backend API
+      try {
+        const response = await fetch('http://localhost:8001/api/v1/dashboard/summary');
+        if (response.ok) {
+          const summaryData = await response.json();
+          setClientCount(summaryData.total_clients || 24);
+          setProjectCount(summaryData.total_projects || 42);
+          setResourceCounts({
+            total: summaryData.total_resources || 0,
+            onboarded: summaryData.resource_breakdown?.onboarded || 0,
+            reserves: summaryData.resource_breakdown?.reserves || 0,
+            resourcePool: summaryData.resource_breakdown?.resource_pool || 0,
+          });
+        }
+      } catch (apiError) {
+        console.error('Error fetching dashboard summary:', apiError);
       }
     } catch (error) {
       console.error('Error fetching data:', error);
@@ -373,7 +377,7 @@ export function DashboardMetricsView({ onClientClick, onResourceClick, onProject
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               <MetricCard
                 title="Clients"
-                count={24}
+                count={clientCount}
                 icon={Users}
                 onClick={() => {}}
               />
@@ -388,7 +392,7 @@ export function DashboardMetricsView({ onClientClick, onResourceClick, onProject
               />
               <MetricCard
                 title="Projects"
-                count={42}
+                count={projectCount}
                 icon={FolderKanban}
                 onClick={() => {}}
               />
