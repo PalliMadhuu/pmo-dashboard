@@ -1,5 +1,5 @@
 import React from 'react';
-import { LayoutDashboard, Users, Briefcase, FolderKanban, Bug, TrendingUp, X } from 'lucide-react';
+import { LayoutDashboard, FolderKanban, X } from 'lucide-react';
 
 interface NavItem {
   id: string;
@@ -19,19 +19,14 @@ interface SidebarProps {
 export const navItems: NavItem[] = [
   { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { id: 'projects',  label: 'Projects',  icon: FolderKanban  },
-  { id: 'resources', label: 'Resources', icon: Users          },
-  { id: 'clients',   label: 'Clients',   icon: Briefcase      },
-  { id: 'defects',   label: 'Defects',   icon: Bug            },
-  { id: 'delivery',  label: 'Delivery',  icon: TrendingUp     },
 ];
 
 export function isActiveTab(activeTab: string, itemId: string): boolean {
-  if (itemId === 'projects')  return activeTab === 'projects'  || activeTab === 'project-snapshot';
-  if (itemId === 'resources') return activeTab === 'resources' || activeTab === 'resource-profile';
-  if (itemId === 'clients')   return activeTab === 'clients'   || activeTab === 'client-details';
+  if (itemId === 'projects') {
+    return activeTab === 'projects' || activeTab === 'project-snapshot';
+  }
   return activeTab === itemId;
 }
-
 export function Sidebar({ activeTab, onTabChange, isOpen = false, onClose }: SidebarProps) {
   const [isHovered, setIsHovered] = React.useState(false);
 
@@ -78,7 +73,7 @@ export function Sidebar({ activeTab, onTabChange, isOpen = false, onClose }: Sid
       {/* ── MOBILE: full-width drawer (hidden on md+) ─────────────────── */}
       {/* Backdrop */}
       <div
-        className={`fixed inset-0 bg-black/50 z-40 transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 bg-black/50 z-[60] transition-opacity duration-300 md:hidden ${
           isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
         onClick={onClose}
@@ -87,7 +82,7 @@ export function Sidebar({ activeTab, onTabChange, isOpen = false, onClose }: Sid
 
       {/* Drawer panel */}
       <aside
-        className={`fixed top-0 left-0 h-full w-72 bg-[#394253] text-white z-50 flex flex-col
+        className={`fixed top-0 left-0 h-full w-72 bg-[#394253] text-white z-[70] flex flex-col
           transition-transform duration-300 ease-in-out md:hidden
           ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}
       >
