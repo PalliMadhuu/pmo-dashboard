@@ -202,23 +202,15 @@ export function DashboardMetricsView() {
         defects: { current: defectsCurrent, change: defectsChange },
       });
 
-      // Fetch summary from backend API
-      try {
-        const response = await fetch('http://localhost:8001/api/v1/dashboard/summary');
-        if (response.ok) {
-          const summaryData = await response.json();
-          setClientCount(summaryData.total_clients || 24);
-          setProjectCount(summaryData.total_projects || 42);
-          setResourceCounts({
-            total: summaryData.total_resources || 0,
-            onboarded: summaryData.resource_breakdown?.onboarded || 0,
-            reserves: summaryData.resource_breakdown?.reserves || 0,
-            resourcePool: summaryData.resource_breakdown?.resource_pool || 0,
-          });
-        }
-      } catch (apiError) {
-        console.error('Error fetching dashboard summary:', apiError);
-      }
+      // Assign mock summary counts directly instead of API call
+      setClientCount(4);
+      setProjectCount(5);
+      setResourceCounts({
+        total: 45,
+        onboarded: 45,
+        reserves: 0,
+        resourcePool: 0,
+      });
     } catch (error) {
       console.error('Error fetching data:', error);
     } finally {

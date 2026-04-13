@@ -32,9 +32,9 @@ export const mockData: Record<string, any[]> = {
       "name": "Umbrella Corp",
       "email": "contact@umbrella.com",
       "status": "active",
-      "created_at": "2024-01-20T00:00:00Z",
+      "created_at": "2025-01-20T00:00:00Z",
       "url": "umbrella.com",
-      "onboarding_date": "2024-01-20T00:00:00Z"
+      "onboarding_date": "2025-01-20T00:00:00Z"
     }
   ],
   "projects": [
@@ -172,794 +172,794 @@ export const mockData: Record<string, any[]> = {
     {
       "id": "pm_p1_0",
       "project_id": "p1",
-      "metric_date": "2024-01-01",
-      "health_score": 82,
-      "utilization_percentage": 91,
-      "velocity_percentage": 92,
+      "metric_date": "2025-01-01",
+      "health_score": 83,
+      "utilization_percentage": 80,
+      "velocity_percentage": 70,
       "defect_count": 4,
-      "sp_delivered": 21,
-      "created_at": "2024-01-01T00:00:00Z"
+      "sp_delivered": 33,
+      "created_at": "2025-01-01T00:00:00Z"
     },
     {
       "id": "pm_p1_1",
       "project_id": "p1",
-      "metric_date": "2024-02-01",
-      "health_score": 89,
-      "utilization_percentage": 89,
-      "velocity_percentage": 99,
-      "defect_count": 4,
-      "sp_delivered": 20,
-      "created_at": "2024-02-01T00:00:00Z"
+      "metric_date": "2025-02-01",
+      "health_score": 86,
+      "utilization_percentage": 90,
+      "velocity_percentage": 76,
+      "defect_count": 0,
+      "sp_delivered": 23,
+      "created_at": "2025-02-01T00:00:00Z"
     },
     {
       "id": "pm_p1_2",
       "project_id": "p1",
-      "metric_date": "2024-03-01",
-      "health_score": 91,
-      "utilization_percentage": 87,
-      "velocity_percentage": 85,
-      "defect_count": 3,
-      "sp_delivered": 34,
-      "created_at": "2024-03-01T00:00:00Z"
+      "metric_date": "2025-03-01",
+      "health_score": 90,
+      "utilization_percentage": 82,
+      "velocity_percentage": 74,
+      "defect_count": 5,
+      "sp_delivered": 30,
+      "created_at": "2025-03-01T00:00:00Z"
     },
     {
       "id": "pm_p1_3",
       "project_id": "p1",
-      "metric_date": "2024-04-01",
-      "health_score": 92,
+      "metric_date": "2025-04-01",
+      "health_score": 79,
       "utilization_percentage": 84,
-      "velocity_percentage": 88,
-      "defect_count": 3,
-      "sp_delivered": 29,
-      "created_at": "2024-04-01T00:00:00Z"
+      "velocity_percentage": 96,
+      "defect_count": 12,
+      "sp_delivered": 25,
+      "created_at": "2025-04-01T00:00:00Z"
     },
     {
       "id": "pm_p1_4",
       "project_id": "p1",
-      "metric_date": "2024-05-01",
-      "health_score": 82,
-      "utilization_percentage": 84,
-      "velocity_percentage": 94,
-      "defect_count": 11,
-      "sp_delivered": 22,
-      "created_at": "2024-05-01T00:00:00Z"
+      "metric_date": "2025-05-01",
+      "health_score": 87,
+      "utilization_percentage": 94,
+      "velocity_percentage": 78,
+      "defect_count": 14,
+      "sp_delivered": 24,
+      "created_at": "2025-05-01T00:00:00Z"
     },
     {
       "id": "pm_p1_5",
       "project_id": "p1",
-      "metric_date": "2024-06-01",
-      "health_score": 77,
-      "utilization_percentage": 94,
-      "velocity_percentage": 95,
-      "defect_count": 4,
-      "sp_delivered": 38,
-      "created_at": "2024-06-01T00:00:00Z"
+      "metric_date": "2025-06-01",
+      "health_score": 80,
+      "utilization_percentage": 93,
+      "velocity_percentage": 92,
+      "defect_count": 9,
+      "sp_delivered": 26,
+      "created_at": "2025-06-01T00:00:00Z"
     },
     {
       "id": "pm_p1_6",
       "project_id": "p1",
-      "metric_date": "2024-07-01",
-      "health_score": 76,
-      "utilization_percentage": 85,
-      "velocity_percentage": 96,
-      "defect_count": 11,
-      "sp_delivered": 38,
-      "created_at": "2024-07-01T00:00:00Z"
+      "metric_date": "2025-07-01",
+      "health_score": 89,
+      "utilization_percentage": 82,
+      "velocity_percentage": 88,
+      "defect_count": 12,
+      "sp_delivered": 22,
+      "created_at": "2025-07-01T00:00:00Z"
     },
     {
       "id": "pm_p1_7",
       "project_id": "p1",
-      "metric_date": "2024-08-01",
-      "health_score": 93,
+      "metric_date": "2025-08-01",
+      "health_score": 94,
       "utilization_percentage": 83,
-      "velocity_percentage": 93,
-      "defect_count": 11,
-      "sp_delivered": 27,
-      "created_at": "2024-08-01T00:00:00Z"
+      "velocity_percentage": 85,
+      "defect_count": 6,
+      "sp_delivered": 38,
+      "created_at": "2025-08-01T00:00:00Z"
     },
     {
       "id": "pm_p1_8",
       "project_id": "p1",
-      "metric_date": "2024-09-01",
-      "health_score": 92,
-      "utilization_percentage": 86,
-      "velocity_percentage": 88,
-      "defect_count": 2,
-      "sp_delivered": 34,
-      "created_at": "2024-09-01T00:00:00Z"
+      "metric_date": "2025-09-01",
+      "health_score": 86,
+      "utilization_percentage": 93,
+      "velocity_percentage": 93,
+      "defect_count": 0,
+      "sp_delivered": 23,
+      "created_at": "2025-09-01T00:00:00Z"
     },
     {
       "id": "pm_p1_9",
       "project_id": "p1",
-      "metric_date": "2024-10-01",
-      "health_score": 94,
-      "utilization_percentage": 89,
-      "velocity_percentage": 83,
-      "defect_count": 11,
-      "sp_delivered": 27,
-      "created_at": "2024-10-01T00:00:00Z"
+      "metric_date": "2025-10-01",
+      "health_score": 84,
+      "utilization_percentage": 80,
+      "velocity_percentage": 76,
+      "defect_count": 12,
+      "sp_delivered": 31,
+      "created_at": "2025-10-01T00:00:00Z"
     },
     {
       "id": "pm_p1_10",
       "project_id": "p1",
-      "metric_date": "2024-11-01",
-      "health_score": 87,
-      "utilization_percentage": 85,
-      "velocity_percentage": 98,
-      "defect_count": 9,
-      "sp_delivered": 26,
-      "created_at": "2024-11-01T00:00:00Z"
+      "metric_date": "2025-11-01",
+      "health_score": 86,
+      "utilization_percentage": 87,
+      "velocity_percentage": 89,
+      "defect_count": 5,
+      "sp_delivered": 32,
+      "created_at": "2025-11-01T00:00:00Z"
     },
     {
       "id": "pm_p1_11",
       "project_id": "p1",
-      "metric_date": "2024-12-01",
-      "health_score": 80,
-      "utilization_percentage": 88,
-      "velocity_percentage": 95,
-      "defect_count": 8,
-      "sp_delivered": 33,
-      "created_at": "2024-12-01T00:00:00Z"
+      "metric_date": "2025-12-01",
+      "health_score": 83,
+      "utilization_percentage": 81,
+      "velocity_percentage": 78,
+      "defect_count": 14,
+      "sp_delivered": 21,
+      "created_at": "2025-12-01T00:00:00Z"
     },
     {
       "id": "pm_p1_12",
       "project_id": "p1",
-      "metric_date": "2025-01-01",
-      "health_score": 78,
-      "utilization_percentage": 83,
-      "velocity_percentage": 84,
-      "defect_count": 8,
-      "sp_delivered": 23,
-      "created_at": "2025-01-01T00:00:00Z"
+      "metric_date": "2026-01-01",
+      "health_score": 89,
+      "utilization_percentage": 82,
+      "velocity_percentage": 94,
+      "defect_count": 10,
+      "sp_delivered": 33,
+      "created_at": "2026-01-01T00:00:00Z"
     },
     {
       "id": "pm_p1_13",
       "project_id": "p1",
-      "metric_date": "2025-02-01",
-      "health_score": 80,
-      "utilization_percentage": 89,
-      "velocity_percentage": 86,
+      "metric_date": "2026-02-01",
+      "health_score": 93,
+      "utilization_percentage": 82,
+      "velocity_percentage": 99,
       "defect_count": 4,
-      "sp_delivered": 27,
-      "created_at": "2025-02-01T00:00:00Z"
+      "sp_delivered": 31,
+      "created_at": "2026-02-01T00:00:00Z"
     },
     {
       "id": "pm_p1_14",
       "project_id": "p1",
-      "metric_date": "2025-03-01",
-      "health_score": 92,
-      "utilization_percentage": 84,
+      "metric_date": "2026-03-01",
+      "health_score": 94,
+      "utilization_percentage": 91,
       "velocity_percentage": 80,
-      "defect_count": 7,
-      "sp_delivered": 20,
-      "created_at": "2025-03-01T00:00:00Z"
+      "defect_count": 10,
+      "sp_delivered": 33,
+      "created_at": "2026-03-01T00:00:00Z"
     },
     {
       "id": "pm_p1_15",
       "project_id": "p1",
-      "metric_date": "2025-04-01",
-      "health_score": 82,
-      "utilization_percentage": 89,
-      "velocity_percentage": 94,
-      "defect_count": 5,
-      "sp_delivered": 23,
-      "created_at": "2025-04-01T00:00:00Z"
+      "metric_date": "2026-04-01",
+      "health_score": 80,
+      "utilization_percentage": 80,
+      "velocity_percentage": 87,
+      "defect_count": 7,
+      "sp_delivered": 38,
+      "created_at": "2026-04-01T00:00:00Z"
     },
     {
       "id": "pm_p1_16",
       "project_id": "p1",
-      "metric_date": "2025-05-01",
-      "health_score": 92,
-      "utilization_percentage": 90,
-      "velocity_percentage": 89,
-      "defect_count": 2,
-      "sp_delivered": 21,
-      "created_at": "2025-05-01T00:00:00Z"
+      "metric_date": "2026-05-01",
+      "health_score": 83,
+      "utilization_percentage": 94,
+      "velocity_percentage": 95,
+      "defect_count": 4,
+      "sp_delivered": 23,
+      "created_at": "2026-05-01T00:00:00Z"
     },
     {
       "id": "pm_p1_17",
       "project_id": "p1",
-      "metric_date": "2025-06-01",
+      "metric_date": "2026-06-01",
       "health_score": 79,
-      "utilization_percentage": 81,
-      "velocity_percentage": 84,
-      "defect_count": 5,
-      "sp_delivered": 38,
-      "created_at": "2025-06-01T00:00:00Z"
+      "utilization_percentage": 85,
+      "velocity_percentage": 82,
+      "defect_count": 12,
+      "sp_delivered": 26,
+      "created_at": "2026-06-01T00:00:00Z"
     },
     {
       "id": "pm_p1_18",
       "project_id": "p1",
-      "metric_date": "2025-07-01",
-      "health_score": 93,
-      "utilization_percentage": 91,
-      "velocity_percentage": 93,
-      "defect_count": 5,
-      "sp_delivered": 30,
-      "created_at": "2025-07-01T00:00:00Z"
+      "metric_date": "2026-07-01",
+      "health_score": 84,
+      "utilization_percentage": 93,
+      "velocity_percentage": 71,
+      "defect_count": 11,
+      "sp_delivered": 29,
+      "created_at": "2026-07-01T00:00:00Z"
     },
     {
       "id": "pm_p1_19",
       "project_id": "p1",
-      "metric_date": "2025-08-01",
-      "health_score": 86,
-      "utilization_percentage": 91,
-      "velocity_percentage": 86,
-      "defect_count": 0,
-      "sp_delivered": 25,
-      "created_at": "2025-08-01T00:00:00Z"
+      "metric_date": "2026-08-01",
+      "health_score": 90,
+      "utilization_percentage": 88,
+      "velocity_percentage": 97,
+      "defect_count": 13,
+      "sp_delivered": 36,
+      "created_at": "2026-08-01T00:00:00Z"
     },
     {
       "id": "pm_p1_20",
       "project_id": "p1",
-      "metric_date": "2025-09-01",
-      "health_score": 80,
-      "utilization_percentage": 90,
-      "velocity_percentage": 76,
-      "defect_count": 3,
-      "sp_delivered": 38,
-      "created_at": "2025-09-01T00:00:00Z"
+      "metric_date": "2026-09-01",
+      "health_score": 88,
+      "utilization_percentage": 88,
+      "velocity_percentage": 93,
+      "defect_count": 9,
+      "sp_delivered": 33,
+      "created_at": "2026-09-01T00:00:00Z"
     },
     {
       "id": "pm_p1_21",
       "project_id": "p1",
-      "metric_date": "2025-10-01",
-      "health_score": 75,
-      "utilization_percentage": 84,
-      "velocity_percentage": 80,
-      "defect_count": 9,
-      "sp_delivered": 37,
-      "created_at": "2025-10-01T00:00:00Z"
+      "metric_date": "2026-10-01",
+      "health_score": 86,
+      "utilization_percentage": 86,
+      "velocity_percentage": 76,
+      "defect_count": 7,
+      "sp_delivered": 38,
+      "created_at": "2026-10-01T00:00:00Z"
     },
     {
       "id": "pm_p1_22",
       "project_id": "p1",
-      "metric_date": "2025-11-01",
-      "health_score": 92,
-      "utilization_percentage": 81,
-      "velocity_percentage": 96,
-      "defect_count": 11,
-      "sp_delivered": 26,
-      "created_at": "2025-11-01T00:00:00Z"
+      "metric_date": "2026-11-01",
+      "health_score": 84,
+      "utilization_percentage": 94,
+      "velocity_percentage": 94,
+      "defect_count": 2,
+      "sp_delivered": 34,
+      "created_at": "2026-11-01T00:00:00Z"
     },
     {
       "id": "pm_p1_23",
       "project_id": "p1",
-      "metric_date": "2025-12-01",
+      "metric_date": "2026-12-01",
       "health_score": 93,
       "utilization_percentage": 93,
-      "velocity_percentage": 71,
-      "defect_count": 2,
-      "sp_delivered": 30,
-      "created_at": "2025-12-01T00:00:00Z"
+      "velocity_percentage": 80,
+      "defect_count": 4,
+      "sp_delivered": 39,
+      "created_at": "2026-12-01T00:00:00Z"
     },
     {
       "id": "pm_p2_0",
       "project_id": "p2",
-      "metric_date": "2024-03-01",
-      "health_score": 76,
-      "utilization_percentage": 84,
-      "velocity_percentage": 99,
-      "defect_count": 12,
-      "sp_delivered": 33,
-      "created_at": "2024-03-01T00:00:00Z"
+      "metric_date": "2025-03-01",
+      "health_score": 88,
+      "utilization_percentage": 94,
+      "velocity_percentage": 73,
+      "defect_count": 13,
+      "sp_delivered": 27,
+      "created_at": "2025-03-01T00:00:00Z"
     },
     {
       "id": "pm_p2_1",
       "project_id": "p2",
-      "metric_date": "2024-04-01",
-      "health_score": 78,
-      "utilization_percentage": 89,
-      "velocity_percentage": 76,
-      "defect_count": 1,
-      "sp_delivered": 25,
-      "created_at": "2024-04-01T00:00:00Z"
+      "metric_date": "2025-04-01",
+      "health_score": 92,
+      "utilization_percentage": 90,
+      "velocity_percentage": 71,
+      "defect_count": 8,
+      "sp_delivered": 23,
+      "created_at": "2025-04-01T00:00:00Z"
     },
     {
       "id": "pm_p2_2",
       "project_id": "p2",
-      "metric_date": "2024-05-01",
-      "health_score": 88,
-      "utilization_percentage": 92,
-      "velocity_percentage": 76,
-      "defect_count": 14,
-      "sp_delivered": 37,
-      "created_at": "2024-05-01T00:00:00Z"
+      "metric_date": "2025-05-01",
+      "health_score": 86,
+      "utilization_percentage": 87,
+      "velocity_percentage": 79,
+      "defect_count": 1,
+      "sp_delivered": 22,
+      "created_at": "2025-05-01T00:00:00Z"
     },
     {
       "id": "pm_p2_3",
       "project_id": "p2",
-      "metric_date": "2024-06-01",
-      "health_score": 83,
-      "utilization_percentage": 83,
-      "velocity_percentage": 89,
-      "defect_count": 6,
-      "sp_delivered": 35,
-      "created_at": "2024-06-01T00:00:00Z"
+      "metric_date": "2025-06-01",
+      "health_score": 87,
+      "utilization_percentage": 84,
+      "velocity_percentage": 85,
+      "defect_count": 0,
+      "sp_delivered": 34,
+      "created_at": "2025-06-01T00:00:00Z"
     },
     {
       "id": "pm_p2_4",
       "project_id": "p2",
-      "metric_date": "2024-07-01",
-      "health_score": 76,
-      "utilization_percentage": 90,
-      "velocity_percentage": 95,
-      "defect_count": 13,
-      "sp_delivered": 28,
-      "created_at": "2024-07-01T00:00:00Z"
+      "metric_date": "2025-07-01",
+      "health_score": 91,
+      "utilization_percentage": 87,
+      "velocity_percentage": 87,
+      "defect_count": 5,
+      "sp_delivered": 24,
+      "created_at": "2025-07-01T00:00:00Z"
     },
     {
       "id": "pm_p2_5",
       "project_id": "p2",
-      "metric_date": "2024-08-01",
-      "health_score": 81,
-      "utilization_percentage": 89,
-      "velocity_percentage": 87,
-      "defect_count": 14,
-      "sp_delivered": 25,
-      "created_at": "2024-08-01T00:00:00Z"
+      "metric_date": "2025-08-01",
+      "health_score": 85,
+      "utilization_percentage": 88,
+      "velocity_percentage": 81,
+      "defect_count": 5,
+      "sp_delivered": 27,
+      "created_at": "2025-08-01T00:00:00Z"
     },
     {
       "id": "pm_p2_6",
       "project_id": "p2",
-      "metric_date": "2024-09-01",
-      "health_score": 79,
+      "metric_date": "2025-09-01",
+      "health_score": 84,
       "utilization_percentage": 86,
-      "velocity_percentage": 78,
-      "defect_count": 9,
-      "sp_delivered": 35,
-      "created_at": "2024-09-01T00:00:00Z"
+      "velocity_percentage": 84,
+      "defect_count": 2,
+      "sp_delivered": 31,
+      "created_at": "2025-09-01T00:00:00Z"
     },
     {
       "id": "pm_p2_7",
       "project_id": "p2",
-      "metric_date": "2024-10-01",
-      "health_score": 82,
-      "utilization_percentage": 92,
-      "velocity_percentage": 90,
+      "metric_date": "2025-10-01",
+      "health_score": 84,
+      "utilization_percentage": 88,
+      "velocity_percentage": 77,
       "defect_count": 6,
-      "sp_delivered": 25,
-      "created_at": "2024-10-01T00:00:00Z"
+      "sp_delivered": 36,
+      "created_at": "2025-10-01T00:00:00Z"
     },
     {
       "id": "pm_p2_8",
       "project_id": "p2",
-      "metric_date": "2024-11-01",
-      "health_score": 94,
-      "utilization_percentage": 91,
-      "velocity_percentage": 82,
+      "metric_date": "2025-11-01",
+      "health_score": 77,
+      "utilization_percentage": 86,
+      "velocity_percentage": 96,
       "defect_count": 6,
-      "sp_delivered": 33,
-      "created_at": "2024-11-01T00:00:00Z"
+      "sp_delivered": 25,
+      "created_at": "2025-11-01T00:00:00Z"
     },
     {
       "id": "pm_p2_9",
       "project_id": "p2",
-      "metric_date": "2024-12-01",
-      "health_score": 86,
-      "utilization_percentage": 86,
-      "velocity_percentage": 98,
-      "defect_count": 6,
-      "sp_delivered": 34,
-      "created_at": "2024-12-01T00:00:00Z"
+      "metric_date": "2025-12-01",
+      "health_score": 85,
+      "utilization_percentage": 89,
+      "velocity_percentage": 79,
+      "defect_count": 13,
+      "sp_delivered": 20,
+      "created_at": "2025-12-01T00:00:00Z"
     },
     {
       "id": "pm_p2_10",
       "project_id": "p2",
-      "metric_date": "2025-01-01",
-      "health_score": 89,
+      "metric_date": "2026-01-01",
+      "health_score": 85,
       "utilization_percentage": 82,
-      "velocity_percentage": 84,
-      "defect_count": 0,
-      "sp_delivered": 23,
-      "created_at": "2025-01-01T00:00:00Z"
+      "velocity_percentage": 89,
+      "defect_count": 14,
+      "sp_delivered": 39,
+      "created_at": "2026-01-01T00:00:00Z"
     },
     {
       "id": "pm_p2_11",
       "project_id": "p2",
-      "metric_date": "2025-02-01",
-      "health_score": 90,
-      "utilization_percentage": 82,
-      "velocity_percentage": 94,
-      "defect_count": 12,
-      "sp_delivered": 21,
-      "created_at": "2025-02-01T00:00:00Z"
+      "metric_date": "2026-02-01",
+      "health_score": 75,
+      "utilization_percentage": 83,
+      "velocity_percentage": 72,
+      "defect_count": 9,
+      "sp_delivered": 23,
+      "created_at": "2026-02-01T00:00:00Z"
     },
     {
       "id": "pm_p2_12",
       "project_id": "p2",
-      "metric_date": "2025-03-01",
+      "metric_date": "2026-03-01",
       "health_score": 83,
-      "utilization_percentage": 89,
-      "velocity_percentage": 81,
-      "defect_count": 11,
-      "sp_delivered": 28,
-      "created_at": "2025-03-01T00:00:00Z"
+      "utilization_percentage": 91,
+      "velocity_percentage": 75,
+      "defect_count": 10,
+      "sp_delivered": 39,
+      "created_at": "2026-03-01T00:00:00Z"
     },
     {
       "id": "pm_p2_13",
       "project_id": "p2",
-      "metric_date": "2025-04-01",
-      "health_score": 80,
+      "metric_date": "2026-04-01",
+      "health_score": 83,
       "utilization_percentage": 91,
-      "velocity_percentage": 99,
-      "defect_count": 12,
-      "sp_delivered": 37,
-      "created_at": "2025-04-01T00:00:00Z"
+      "velocity_percentage": 79,
+      "defect_count": 14,
+      "sp_delivered": 31,
+      "created_at": "2026-04-01T00:00:00Z"
     },
     {
       "id": "pm_p2_14",
       "project_id": "p2",
-      "metric_date": "2025-05-01",
-      "health_score": 89,
-      "utilization_percentage": 80,
-      "velocity_percentage": 94,
-      "defect_count": 14,
-      "sp_delivered": 37,
-      "created_at": "2025-05-01T00:00:00Z"
+      "metric_date": "2026-05-01",
+      "health_score": 94,
+      "utilization_percentage": 84,
+      "velocity_percentage": 95,
+      "defect_count": 5,
+      "sp_delivered": 32,
+      "created_at": "2026-05-01T00:00:00Z"
     },
     {
       "id": "pm_p2_15",
       "project_id": "p2",
-      "metric_date": "2025-06-01",
-      "health_score": 82,
-      "utilization_percentage": 88,
-      "velocity_percentage": 78,
-      "defect_count": 3,
-      "sp_delivered": 39,
-      "created_at": "2025-06-01T00:00:00Z"
+      "metric_date": "2026-06-01",
+      "health_score": 79,
+      "utilization_percentage": 93,
+      "velocity_percentage": 83,
+      "defect_count": 12,
+      "sp_delivered": 32,
+      "created_at": "2026-06-01T00:00:00Z"
     },
     {
       "id": "pm_p2_16",
       "project_id": "p2",
-      "metric_date": "2025-07-01",
-      "health_score": 76,
-      "utilization_percentage": 81,
-      "velocity_percentage": 91,
-      "defect_count": 11,
-      "sp_delivered": 23,
-      "created_at": "2025-07-01T00:00:00Z"
+      "metric_date": "2026-07-01",
+      "health_score": 90,
+      "utilization_percentage": 92,
+      "velocity_percentage": 84,
+      "defect_count": 4,
+      "sp_delivered": 31,
+      "created_at": "2026-07-01T00:00:00Z"
     },
     {
       "id": "pm_p2_17",
       "project_id": "p2",
-      "metric_date": "2025-08-01",
+      "metric_date": "2026-08-01",
       "health_score": 87,
-      "utilization_percentage": 93,
-      "velocity_percentage": 76,
-      "defect_count": 0,
-      "sp_delivered": 38,
-      "created_at": "2025-08-01T00:00:00Z"
+      "utilization_percentage": 85,
+      "velocity_percentage": 80,
+      "defect_count": 5,
+      "sp_delivered": 34,
+      "created_at": "2026-08-01T00:00:00Z"
     },
     {
       "id": "pm_p2_18",
       "project_id": "p2",
-      "metric_date": "2025-09-01",
-      "health_score": 85,
-      "utilization_percentage": 94,
-      "velocity_percentage": 76,
-      "defect_count": 9,
-      "sp_delivered": 35,
-      "created_at": "2025-09-01T00:00:00Z"
+      "metric_date": "2026-09-01",
+      "health_score": 75,
+      "utilization_percentage": 89,
+      "velocity_percentage": 79,
+      "defect_count": 0,
+      "sp_delivered": 33,
+      "created_at": "2026-09-01T00:00:00Z"
     },
     {
       "id": "pm_p2_19",
       "project_id": "p2",
-      "metric_date": "2025-10-01",
-      "health_score": 89,
-      "utilization_percentage": 83,
-      "velocity_percentage": 88,
-      "defect_count": 8,
-      "sp_delivered": 30,
-      "created_at": "2025-10-01T00:00:00Z"
+      "metric_date": "2026-10-01",
+      "health_score": 92,
+      "utilization_percentage": 80,
+      "velocity_percentage": 89,
+      "defect_count": 7,
+      "sp_delivered": 26,
+      "created_at": "2026-10-01T00:00:00Z"
     },
     {
       "id": "pm_p2_20",
       "project_id": "p2",
-      "metric_date": "2025-11-01",
-      "health_score": 86,
-      "utilization_percentage": 81,
-      "velocity_percentage": 89,
-      "defect_count": 3,
+      "metric_date": "2026-11-01",
+      "health_score": 92,
+      "utilization_percentage": 91,
+      "velocity_percentage": 99,
+      "defect_count": 7,
       "sp_delivered": 22,
-      "created_at": "2025-11-01T00:00:00Z"
+      "created_at": "2026-11-01T00:00:00Z"
     },
     {
       "id": "pm_p2_21",
       "project_id": "p2",
-      "metric_date": "2025-12-01",
-      "health_score": 90,
-      "utilization_percentage": 88,
-      "velocity_percentage": 84,
-      "defect_count": 7,
-      "sp_delivered": 29,
-      "created_at": "2025-12-01T00:00:00Z"
+      "metric_date": "2026-12-01",
+      "health_score": 83,
+      "utilization_percentage": 89,
+      "velocity_percentage": 71,
+      "defect_count": 9,
+      "sp_delivered": 39,
+      "created_at": "2026-12-01T00:00:00Z"
     },
     {
       "id": "pm_p3_0",
       "project_id": "p3",
-      "metric_date": "2025-01-01",
-      "health_score": 89,
-      "utilization_percentage": 94,
-      "velocity_percentage": 75,
-      "defect_count": 1,
-      "sp_delivered": 30,
-      "created_at": "2025-01-01T00:00:00Z"
+      "metric_date": "2025-05-01",
+      "health_score": 91,
+      "utilization_percentage": 85,
+      "velocity_percentage": 70,
+      "defect_count": 2,
+      "sp_delivered": 25,
+      "created_at": "2025-05-01T00:00:00Z"
     },
     {
       "id": "pm_p3_1",
       "project_id": "p3",
-      "metric_date": "2025-02-01",
-      "health_score": 75,
-      "utilization_percentage": 83,
-      "velocity_percentage": 73,
-      "defect_count": 13,
-      "sp_delivered": 29,
-      "created_at": "2025-02-01T00:00:00Z"
+      "metric_date": "2025-06-01",
+      "health_score": 84,
+      "utilization_percentage": 90,
+      "velocity_percentage": 84,
+      "defect_count": 0,
+      "sp_delivered": 32,
+      "created_at": "2025-06-01T00:00:00Z"
     },
     {
       "id": "pm_p3_2",
       "project_id": "p3",
-      "metric_date": "2025-03-01",
-      "health_score": 92,
-      "utilization_percentage": 81,
-      "velocity_percentage": 82,
-      "defect_count": 8,
-      "sp_delivered": 36,
-      "created_at": "2025-03-01T00:00:00Z"
+      "metric_date": "2025-07-01",
+      "health_score": 81,
+      "utilization_percentage": 93,
+      "velocity_percentage": 76,
+      "defect_count": 4,
+      "sp_delivered": 33,
+      "created_at": "2025-07-01T00:00:00Z"
     },
     {
       "id": "pm_p3_3",
       "project_id": "p3",
-      "metric_date": "2025-04-01",
-      "health_score": 83,
+      "metric_date": "2025-08-01",
+      "health_score": 77,
       "utilization_percentage": 92,
-      "velocity_percentage": 70,
-      "defect_count": 3,
-      "sp_delivered": 26,
-      "created_at": "2025-04-01T00:00:00Z"
+      "velocity_percentage": 89,
+      "defect_count": 4,
+      "sp_delivered": 28,
+      "created_at": "2025-08-01T00:00:00Z"
     },
     {
       "id": "pm_p3_4",
       "project_id": "p3",
-      "metric_date": "2025-05-01",
-      "health_score": 75,
-      "utilization_percentage": 84,
-      "velocity_percentage": 93,
-      "defect_count": 4,
-      "sp_delivered": 31,
-      "created_at": "2025-05-01T00:00:00Z"
+      "metric_date": "2025-09-01",
+      "health_score": 87,
+      "utilization_percentage": 91,
+      "velocity_percentage": 90,
+      "defect_count": 11,
+      "sp_delivered": 21,
+      "created_at": "2025-09-01T00:00:00Z"
     },
     {
       "id": "pm_p3_5",
       "project_id": "p3",
-      "metric_date": "2025-06-01",
-      "health_score": 80,
-      "utilization_percentage": 89,
-      "velocity_percentage": 80,
-      "defect_count": 9,
-      "sp_delivered": 36,
-      "created_at": "2025-06-01T00:00:00Z"
+      "metric_date": "2025-10-01",
+      "health_score": 86,
+      "utilization_percentage": 86,
+      "velocity_percentage": 98,
+      "defect_count": 4,
+      "sp_delivered": 30,
+      "created_at": "2025-10-01T00:00:00Z"
     },
     {
       "id": "pm_p3_6",
       "project_id": "p3",
-      "metric_date": "2025-07-01",
-      "health_score": 85,
-      "utilization_percentage": 84,
-      "velocity_percentage": 87,
-      "defect_count": 7,
-      "sp_delivered": 37,
-      "created_at": "2025-07-01T00:00:00Z"
+      "metric_date": "2025-11-01",
+      "health_score": 75,
+      "utilization_percentage": 93,
+      "velocity_percentage": 85,
+      "defect_count": 14,
+      "sp_delivered": 21,
+      "created_at": "2025-11-01T00:00:00Z"
     },
     {
       "id": "pm_p3_7",
       "project_id": "p3",
-      "metric_date": "2025-08-01",
-      "health_score": 78,
-      "utilization_percentage": 80,
-      "velocity_percentage": 93,
-      "defect_count": 6,
-      "sp_delivered": 38,
-      "created_at": "2025-08-01T00:00:00Z"
+      "metric_date": "2025-12-01",
+      "health_score": 75,
+      "utilization_percentage": 84,
+      "velocity_percentage": 89,
+      "defect_count": 4,
+      "sp_delivered": 28,
+      "created_at": "2025-12-01T00:00:00Z"
     },
     {
       "id": "pm_p3_8",
       "project_id": "p3",
-      "metric_date": "2025-09-01",
-      "health_score": 78,
-      "utilization_percentage": 90,
-      "velocity_percentage": 88,
-      "defect_count": 0,
-      "sp_delivered": 23,
-      "created_at": "2025-09-01T00:00:00Z"
+      "metric_date": "2026-01-01",
+      "health_score": 94,
+      "utilization_percentage": 93,
+      "velocity_percentage": 97,
+      "defect_count": 13,
+      "sp_delivered": 24,
+      "created_at": "2026-01-01T00:00:00Z"
     },
     {
       "id": "pm_p3_9",
       "project_id": "p3",
-      "metric_date": "2025-10-01",
-      "health_score": 92,
-      "utilization_percentage": 85,
-      "velocity_percentage": 73,
-      "defect_count": 0,
-      "sp_delivered": 32,
-      "created_at": "2025-10-01T00:00:00Z"
+      "metric_date": "2026-02-01",
+      "health_score": 91,
+      "utilization_percentage": 89,
+      "velocity_percentage": 75,
+      "defect_count": 14,
+      "sp_delivered": 33,
+      "created_at": "2026-02-01T00:00:00Z"
     },
     {
       "id": "pm_p3_10",
       "project_id": "p3",
-      "metric_date": "2025-11-01",
-      "health_score": 79,
-      "utilization_percentage": 81,
-      "velocity_percentage": 97,
-      "defect_count": 3,
-      "sp_delivered": 34,
-      "created_at": "2025-11-01T00:00:00Z"
+      "metric_date": "2026-03-01",
+      "health_score": 80,
+      "utilization_percentage": 83,
+      "velocity_percentage": 88,
+      "defect_count": 4,
+      "sp_delivered": 25,
+      "created_at": "2026-03-01T00:00:00Z"
     },
     {
       "id": "pm_p3_11",
       "project_id": "p3",
-      "metric_date": "2025-12-01",
-      "health_score": 90,
-      "utilization_percentage": 80,
-      "velocity_percentage": 90,
-      "defect_count": 5,
-      "sp_delivered": 25,
-      "created_at": "2025-12-01T00:00:00Z"
+      "metric_date": "2026-04-01",
+      "health_score": 79,
+      "utilization_percentage": 82,
+      "velocity_percentage": 85,
+      "defect_count": 8,
+      "sp_delivered": 21,
+      "created_at": "2026-04-01T00:00:00Z"
     },
     {
       "id": "pm_p4_0",
       "project_id": "p4",
-      "metric_date": "2025-06-01",
-      "health_score": 81,
-      "utilization_percentage": 88,
-      "velocity_percentage": 91,
-      "defect_count": 9,
-      "sp_delivered": 23,
-      "created_at": "2025-06-01T00:00:00Z"
+      "metric_date": "2025-12-01",
+      "health_score": 75,
+      "utilization_percentage": 82,
+      "velocity_percentage": 93,
+      "defect_count": 10,
+      "sp_delivered": 36,
+      "created_at": "2025-12-01T00:00:00Z"
     },
     {
       "id": "pm_p4_1",
       "project_id": "p4",
-      "metric_date": "2025-07-01",
-      "health_score": 81,
-      "utilization_percentage": 88,
-      "velocity_percentage": 93,
-      "defect_count": 0,
-      "sp_delivered": 37,
-      "created_at": "2025-07-01T00:00:00Z"
+      "metric_date": "2026-01-01",
+      "health_score": 87,
+      "utilization_percentage": 94,
+      "velocity_percentage": 92,
+      "defect_count": 2,
+      "sp_delivered": 27,
+      "created_at": "2026-01-01T00:00:00Z"
     },
     {
       "id": "pm_p4_2",
       "project_id": "p4",
-      "metric_date": "2025-08-01",
-      "health_score": 78,
+      "metric_date": "2026-02-01",
+      "health_score": 90,
       "utilization_percentage": 82,
-      "velocity_percentage": 96,
-      "defect_count": 13,
-      "sp_delivered": 21,
-      "created_at": "2025-08-01T00:00:00Z"
+      "velocity_percentage": 87,
+      "defect_count": 5,
+      "sp_delivered": 35,
+      "created_at": "2026-02-01T00:00:00Z"
     },
     {
       "id": "pm_p4_3",
       "project_id": "p4",
-      "metric_date": "2025-09-01",
-      "health_score": 88,
-      "utilization_percentage": 82,
-      "velocity_percentage": 70,
+      "metric_date": "2026-03-01",
+      "health_score": 90,
+      "utilization_percentage": 92,
+      "velocity_percentage": 78,
       "defect_count": 10,
-      "sp_delivered": 30,
-      "created_at": "2025-09-01T00:00:00Z"
+      "sp_delivered": 21,
+      "created_at": "2026-03-01T00:00:00Z"
     },
     {
       "id": "pm_p4_4",
       "project_id": "p4",
-      "metric_date": "2025-10-01",
-      "health_score": 90,
-      "utilization_percentage": 90,
-      "velocity_percentage": 98,
-      "defect_count": 11,
-      "sp_delivered": 37,
-      "created_at": "2025-10-01T00:00:00Z"
+      "metric_date": "2026-04-01",
+      "health_score": 93,
+      "utilization_percentage": 93,
+      "velocity_percentage": 99,
+      "defect_count": 10,
+      "sp_delivered": 36,
+      "created_at": "2026-04-01T00:00:00Z"
     },
     {
       "id": "pm_p4_5",
       "project_id": "p4",
-      "metric_date": "2025-11-01",
-      "health_score": 79,
-      "utilization_percentage": 87,
-      "velocity_percentage": 83,
-      "defect_count": 7,
-      "sp_delivered": 24,
-      "created_at": "2025-11-01T00:00:00Z"
+      "metric_date": "2026-05-01",
+      "health_score": 75,
+      "utilization_percentage": 80,
+      "velocity_percentage": 98,
+      "defect_count": 2,
+      "sp_delivered": 29,
+      "created_at": "2026-05-01T00:00:00Z"
     },
     {
       "id": "pm_p4_6",
       "project_id": "p4",
-      "metric_date": "2025-12-01",
-      "health_score": 82,
-      "utilization_percentage": 82,
-      "velocity_percentage": 81,
-      "defect_count": 13,
-      "sp_delivered": 24,
-      "created_at": "2025-12-01T00:00:00Z"
+      "metric_date": "2026-06-01",
+      "health_score": 81,
+      "utilization_percentage": 89,
+      "velocity_percentage": 93,
+      "defect_count": 9,
+      "sp_delivered": 20,
+      "created_at": "2026-06-01T00:00:00Z"
     },
     {
       "id": "pm_p4_7",
       "project_id": "p4",
-      "metric_date": "2026-01-01",
-      "health_score": 79,
-      "utilization_percentage": 85,
-      "velocity_percentage": 92,
-      "defect_count": 7,
-      "sp_delivered": 39,
-      "created_at": "2026-01-01T00:00:00Z"
+      "metric_date": "2026-07-01",
+      "health_score": 85,
+      "utilization_percentage": 89,
+      "velocity_percentage": 96,
+      "defect_count": 8,
+      "sp_delivered": 30,
+      "created_at": "2026-07-01T00:00:00Z"
     },
     {
       "id": "pm_p5_0",
       "project_id": "p5",
-      "metric_date": "2025-08-01",
-      "health_score": 93,
-      "utilization_percentage": 86,
-      "velocity_percentage": 95,
-      "defect_count": 11,
-      "sp_delivered": 35,
-      "created_at": "2025-08-01T00:00:00Z"
+      "metric_date": "2026-01-01",
+      "health_score": 90,
+      "utilization_percentage": 87,
+      "velocity_percentage": 91,
+      "defect_count": 2,
+      "sp_delivered": 36,
+      "created_at": "2026-01-01T00:00:00Z"
     },
     {
       "id": "pm_p5_1",
       "project_id": "p5",
-      "metric_date": "2025-09-01",
-      "health_score": 89,
+      "metric_date": "2026-02-01",
+      "health_score": 93,
       "utilization_percentage": 89,
-      "velocity_percentage": 88,
-      "defect_count": 10,
-      "sp_delivered": 28,
-      "created_at": "2025-09-01T00:00:00Z"
+      "velocity_percentage": 73,
+      "defect_count": 1,
+      "sp_delivered": 37,
+      "created_at": "2026-02-01T00:00:00Z"
     },
     {
       "id": "pm_p5_2",
       "project_id": "p5",
-      "metric_date": "2025-10-01",
-      "health_score": 93,
-      "utilization_percentage": 87,
-      "velocity_percentage": 70,
-      "defect_count": 0,
-      "sp_delivered": 26,
-      "created_at": "2025-10-01T00:00:00Z"
+      "metric_date": "2026-03-01",
+      "health_score": 90,
+      "utilization_percentage": 94,
+      "velocity_percentage": 96,
+      "defect_count": 12,
+      "sp_delivered": 21,
+      "created_at": "2026-03-01T00:00:00Z"
     },
     {
       "id": "pm_p5_3",
       "project_id": "p5",
-      "metric_date": "2025-11-01",
-      "health_score": 90,
-      "utilization_percentage": 90,
-      "velocity_percentage": 71,
+      "metric_date": "2026-04-01",
+      "health_score": 93,
+      "utilization_percentage": 92,
+      "velocity_percentage": 83,
       "defect_count": 1,
-      "sp_delivered": 37,
-      "created_at": "2025-11-01T00:00:00Z"
+      "sp_delivered": 22,
+      "created_at": "2026-04-01T00:00:00Z"
     },
     {
       "id": "pm_p5_4",
       "project_id": "p5",
-      "metric_date": "2025-12-01",
-      "health_score": 77,
-      "utilization_percentage": 92,
-      "velocity_percentage": 96,
-      "defect_count": 14,
+      "metric_date": "2026-05-01",
+      "health_score": 89,
+      "utilization_percentage": 82,
+      "velocity_percentage": 97,
+      "defect_count": 7,
       "sp_delivered": 23,
-      "created_at": "2025-12-01T00:00:00Z"
+      "created_at": "2026-05-01T00:00:00Z"
     },
     {
       "id": "pm_p5_5",
       "project_id": "p5",
-      "metric_date": "2026-01-01",
-      "health_score": 78,
-      "utilization_percentage": 91,
-      "velocity_percentage": 77,
-      "defect_count": 10,
-      "sp_delivered": 21,
-      "created_at": "2026-01-01T00:00:00Z"
+      "metric_date": "2026-06-01",
+      "health_score": 93,
+      "utilization_percentage": 85,
+      "velocity_percentage": 75,
+      "defect_count": 11,
+      "sp_delivered": 32,
+      "created_at": "2026-06-01T00:00:00Z"
     }
   ],
   "resources": [
@@ -971,7 +971,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r2",
@@ -981,7 +981,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r3",
@@ -991,7 +991,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     },
     {
       "id": "r4",
@@ -1001,7 +1001,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Associate Project Manager"
     },
     {
       "id": "r5",
@@ -1011,7 +1011,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Project Manager"
     },
     {
       "id": "r6",
@@ -1021,7 +1021,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Technical Manager"
     },
     {
       "id": "r7",
@@ -1031,7 +1031,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Senior Technical Manager"
     },
     {
       "id": "r8",
@@ -1041,7 +1041,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r9",
@@ -1051,7 +1051,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r10",
@@ -1061,7 +1061,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     },
     {
       "id": "r11",
@@ -1071,7 +1071,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Project Manager"
     },
     {
       "id": "r12",
@@ -1081,7 +1081,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Project Manager"
     },
     {
       "id": "r13",
@@ -1091,7 +1091,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Technical Manager"
     },
     {
       "id": "r14",
@@ -1101,7 +1101,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Senior Technical Manager"
     },
     {
       "id": "r15",
@@ -1111,7 +1111,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r16",
@@ -1121,7 +1121,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r17",
@@ -1131,7 +1131,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     },
     {
       "id": "r18",
@@ -1141,7 +1141,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Associate Project Manager"
     },
     {
       "id": "r19",
@@ -1151,7 +1151,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Project Manager"
     },
     {
       "id": "r20",
@@ -1161,7 +1161,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Technical Manager"
     },
     {
       "id": "r21",
@@ -1171,7 +1171,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Senior Technical Manager"
     },
     {
       "id": "r22",
@@ -1181,7 +1181,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r23",
@@ -1191,7 +1191,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r24",
@@ -1201,7 +1201,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     },
     {
       "id": "r25",
@@ -1211,7 +1211,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Project Manager"
     },
     {
       "id": "r26",
@@ -1221,7 +1221,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Project Manager"
     },
     {
       "id": "r27",
@@ -1231,7 +1231,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Technical Manager"
     },
     {
       "id": "r28",
@@ -1241,7 +1241,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Senior Technical Manager"
     },
     {
       "id": "r29",
@@ -1251,7 +1251,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r30",
@@ -1261,7 +1261,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r31",
@@ -1271,7 +1271,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     },
     {
       "id": "r32",
@@ -1281,7 +1281,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Associate Project Manager"
     },
     {
       "id": "r33",
@@ -1291,7 +1291,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Project Manager"
     },
     {
       "id": "r34",
@@ -1301,7 +1301,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Technical Manager"
     },
     {
       "id": "r35",
@@ -1311,7 +1311,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Senior Technical Manager"
     },
     {
       "id": "r36",
@@ -1321,7 +1321,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r37",
@@ -1331,7 +1331,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r38",
@@ -1341,7 +1341,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     },
     {
       "id": "r39",
@@ -1351,7 +1351,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Project Manager"
     },
     {
       "id": "r40",
@@ -1361,7 +1361,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Project Manager"
     },
     {
       "id": "r41",
@@ -1371,7 +1371,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Technical Manager"
     },
     {
       "id": "r42",
@@ -1381,7 +1381,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Senior Technical Manager"
     },
     {
       "id": "r43",
@@ -1391,7 +1391,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Associate Software Engineer"
     },
     {
       "id": "r44",
@@ -1401,7 +1401,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff"
+      "designation": "Software Engineer"
     },
     {
       "id": "r45",
@@ -1411,7 +1411,7 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff"
+      "designation": "Lead Software Engineer"
     }
   ],
   "resources_extended": [
@@ -1423,10 +1423,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Associate Software Engineer",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r2",
@@ -1436,10 +1436,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Software Engineer",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r3",
@@ -1449,10 +1449,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 2,
+      "designation": "Lead Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r4",
@@ -1462,10 +1462,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Associate Project Manager",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r5",
@@ -1475,10 +1475,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r6",
@@ -1488,10 +1488,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Technical Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r7",
@@ -1501,10 +1501,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Senior Technical Manager",
       "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r8",
@@ -1514,10 +1514,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Associate Software Engineer",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r9",
@@ -1527,10 +1527,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r10",
@@ -1540,10 +1540,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Lead Software Engineer",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r11",
@@ -1553,10 +1553,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 2,
+      "designation": "Associate Project Manager",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r12",
@@ -1566,10 +1566,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 2,
+      "designation": "Project Manager",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r13",
@@ -1579,10 +1579,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Technical Manager",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r14",
@@ -1592,10 +1592,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Senior Technical Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r15",
@@ -1605,10 +1605,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Associate Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r16",
@@ -1618,10 +1618,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
+      "designation": "Software Engineer",
       "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r17",
@@ -1631,10 +1631,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Lead Software Engineer",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r18",
@@ -1644,10 +1644,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Associate Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r19",
@@ -1657,10 +1657,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Project Manager",
       "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r20",
@@ -1670,10 +1670,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
+      "designation": "Technical Manager",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r21",
@@ -1683,10 +1683,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Senior Technical Manager",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r22",
@@ -1696,10 +1696,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Associate Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r23",
@@ -1709,10 +1709,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Software Engineer",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r24",
@@ -1722,10 +1722,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
+      "designation": "Lead Software Engineer",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r25",
@@ -1735,10 +1735,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Associate Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r26",
@@ -1748,10 +1748,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r27",
@@ -1761,10 +1761,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Technical Manager",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r28",
@@ -1774,10 +1774,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Senior Technical Manager",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r29",
@@ -1787,10 +1787,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Associate Software Engineer",
       "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r30",
@@ -1800,10 +1800,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r31",
@@ -1813,10 +1813,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Lead Software Engineer",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r32",
@@ -1826,10 +1826,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
+      "designation": "Associate Project Manager",
       "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r33",
@@ -1839,10 +1839,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r34",
@@ -1852,10 +1852,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Technical Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r35",
@@ -1865,10 +1865,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
+      "designation": "Senior Technical Manager",
       "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r36",
@@ -1878,10 +1878,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Associate Software Engineer",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r37",
@@ -1891,10 +1891,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Software Engineer",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r38",
@@ -1904,10 +1904,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
+      "designation": "Lead Software Engineer",
       "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r39",
@@ -1917,10 +1917,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Associate Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r40",
@@ -1930,10 +1930,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Project Manager",
+      "total_projects": 2,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r41",
@@ -1943,10 +1943,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Technical Manager",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r42",
@@ -1956,10 +1956,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 3,
+      "designation": "Senior Technical Manager",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r43",
@@ -1969,10 +1969,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 2,
+      "designation": "Associate Software Engineer",
+      "total_projects": 1,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r44",
@@ -1982,10 +1982,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "billable",
       "practice_area": "QA",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     },
     {
       "id": "r45",
@@ -1995,10 +1995,10 @@ export const mockData: Record<string, any[]> = {
       "status": "active",
       "billable_status": "non-billable",
       "practice_area": "Engineering",
-      "designation": "Staff",
-      "total_projects": 1,
+      "designation": "Lead Software Engineer",
+      "total_projects": 3,
       "current_allocation": 100,
-      "join_date": "2023-01-01"
+      "join_date": "2024-01-01"
     }
   ],
   "resource_technologies": [],
@@ -2863,9 +2863,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-10-15",
-      "metric_date": "2025-10-15",
-      "story_points": 4
+      "found_on": "2026-02-15",
+      "metric_date": "2026-03-15",
+      "story_points": 2
     },
     {
       "id": "d2",
@@ -2876,9 +2876,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-12-15",
-      "metric_date": "2025-04-15",
-      "story_points": 5
+      "found_on": "2026-01-15",
+      "metric_date": "2026-04-15",
+      "story_points": 4
     },
     {
       "id": "d3",
@@ -2889,9 +2889,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-01-15",
-      "metric_date": "2025-04-15",
-      "story_points": 5
+      "found_on": "2026-04-15",
+      "metric_date": "2026-04-15",
+      "story_points": 3
     },
     {
       "id": "d4",
@@ -2902,9 +2902,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-12-15",
-      "metric_date": "2025-11-15",
-      "story_points": 1
+      "found_on": "2026-04-15",
+      "metric_date": "2026-03-15",
+      "story_points": 3
     },
     {
       "id": "d5",
@@ -2915,9 +2915,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-02-15",
-      "metric_date": "2025-03-15",
-      "story_points": 5
+      "found_on": "2026-03-15",
+      "metric_date": "2026-04-15",
+      "story_points": 4
     },
     {
       "id": "d6",
@@ -2928,9 +2928,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-11-15",
-      "metric_date": "2025-09-15",
-      "story_points": 3
+      "found_on": "2026-04-15",
+      "metric_date": "2026-03-15",
+      "story_points": 4
     },
     {
       "id": "d7",
@@ -2941,9 +2941,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-04-15",
-      "metric_date": "2025-07-15",
-      "story_points": 3
+      "found_on": "2026-03-15",
+      "metric_date": "2026-02-15",
+      "story_points": 4
     },
     {
       "id": "d8",
@@ -2954,9 +2954,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-06-15",
-      "metric_date": "2025-01-15",
-      "story_points": 5
+      "found_on": "2026-01-15",
+      "metric_date": "2026-03-15",
+      "story_points": 3
     },
     {
       "id": "d9",
@@ -2967,9 +2967,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-10-15",
-      "metric_date": "2025-01-15",
-      "story_points": 5
+      "found_on": "2026-02-15",
+      "metric_date": "2026-02-15",
+      "story_points": 2
     },
     {
       "id": "d10",
@@ -2980,8 +2980,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-09-15",
-      "metric_date": "2025-06-15",
+      "found_on": "2026-03-15",
+      "metric_date": "2026-03-15",
       "story_points": 2
     },
     {
@@ -2993,9 +2993,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-05-15",
-      "metric_date": "2025-10-15",
-      "story_points": 5
+      "found_on": "2026-01-15",
+      "metric_date": "2026-01-15",
+      "story_points": 4
     },
     {
       "id": "d12",
@@ -3006,9 +3006,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-05-15",
-      "metric_date": "2025-07-15",
-      "story_points": 1
+      "found_on": "2026-01-15",
+      "metric_date": "2026-01-15",
+      "story_points": 4
     },
     {
       "id": "d13",
@@ -3019,9 +3019,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-06-15",
-      "metric_date": "2025-12-15",
-      "story_points": 3
+      "found_on": "2026-03-15",
+      "metric_date": "2026-01-15",
+      "story_points": 2
     },
     {
       "id": "d14",
@@ -3032,9 +3032,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-06-15",
-      "metric_date": "2025-01-15",
-      "story_points": 1
+      "found_on": "2026-03-15",
+      "metric_date": "2026-02-15",
+      "story_points": 5
     },
     {
       "id": "d15",
@@ -3045,9 +3045,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-08-15",
-      "metric_date": "2025-06-15",
-      "story_points": 5
+      "found_on": "2026-03-15",
+      "metric_date": "2026-03-15",
+      "story_points": 2
     },
     {
       "id": "d16",
@@ -3058,9 +3058,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-04-15",
-      "metric_date": "2025-09-15",
-      "story_points": 1
+      "found_on": "2026-03-15",
+      "metric_date": "2026-01-15",
+      "story_points": 3
     },
     {
       "id": "d17",
@@ -3071,9 +3071,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-04-15",
-      "metric_date": "2025-05-15",
-      "story_points": 3
+      "found_on": "2026-04-15",
+      "metric_date": "2026-02-15",
+      "story_points": 4
     },
     {
       "id": "d18",
@@ -3084,9 +3084,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-02-15",
-      "metric_date": "2025-01-15",
-      "story_points": 1
+      "found_on": "2026-03-15",
+      "metric_date": "2026-01-15",
+      "story_points": 4
     },
     {
       "id": "d19",
@@ -3097,9 +3097,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-02-15",
-      "metric_date": "2025-10-15",
-      "story_points": 3
+      "found_on": "2026-02-15",
+      "metric_date": "2026-04-15",
+      "story_points": 4
     },
     {
       "id": "d20",
@@ -3110,8 +3110,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-02-15",
-      "metric_date": "2025-07-15",
+      "found_on": "2026-03-15",
+      "metric_date": "2026-02-15",
       "story_points": 5
     },
     {
@@ -3123,9 +3123,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-03-15",
-      "metric_date": "2025-11-15",
-      "story_points": 3
+      "found_on": "2026-02-15",
+      "metric_date": "2026-03-15",
+      "story_points": 2
     },
     {
       "id": "d22",
@@ -3136,8 +3136,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-07-15",
-      "metric_date": "2025-04-15",
+      "found_on": "2026-01-15",
+      "metric_date": "2026-04-15",
       "story_points": 4
     },
     {
@@ -3149,8 +3149,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-09-15",
-      "metric_date": "2025-09-15",
+      "found_on": "2026-03-15",
+      "metric_date": "2026-01-15",
       "story_points": 3
     },
     {
@@ -3162,8 +3162,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-08-15",
-      "metric_date": "2025-02-15",
+      "found_on": "2026-03-15",
+      "metric_date": "2026-03-15",
       "story_points": 2
     },
     {
@@ -3175,9 +3175,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-06-15",
-      "metric_date": "2025-05-15",
-      "story_points": 4
+      "found_on": "2026-03-15",
+      "metric_date": "2026-01-15",
+      "story_points": 5
     },
     {
       "id": "d26",
@@ -3188,9 +3188,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-12-15",
-      "metric_date": "2025-02-15",
-      "story_points": 1
+      "found_on": "2026-04-15",
+      "metric_date": "2026-03-15",
+      "story_points": 4
     },
     {
       "id": "d27",
@@ -3201,9 +3201,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-05-15",
-      "metric_date": "2025-05-15",
-      "story_points": 5
+      "found_on": "2026-02-15",
+      "metric_date": "2026-01-15",
+      "story_points": 1
     },
     {
       "id": "d28",
@@ -3214,9 +3214,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-10-15",
-      "metric_date": "2025-04-15",
-      "story_points": 3
+      "found_on": "2026-02-15",
+      "metric_date": "2026-01-15",
+      "story_points": 4
     },
     {
       "id": "d29",
@@ -3227,9 +3227,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-03-15",
-      "metric_date": "2025-07-15",
-      "story_points": 3
+      "found_on": "2026-01-15",
+      "metric_date": "2026-02-15",
+      "story_points": 2
     },
     {
       "id": "d30",
@@ -3240,9 +3240,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-08-15",
-      "metric_date": "2025-04-15",
-      "story_points": 4
+      "found_on": "2026-03-15",
+      "metric_date": "2026-02-15",
+      "story_points": 5
     },
     {
       "id": "d31",
@@ -3253,8 +3253,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-09-15",
-      "metric_date": "2025-07-15",
+      "found_on": "2026-03-15",
+      "metric_date": "2026-03-15",
       "story_points": 1
     },
     {
@@ -3266,8 +3266,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-05-15",
-      "metric_date": "2025-06-15",
+      "found_on": "2026-04-15",
+      "metric_date": "2026-01-15",
       "story_points": 5
     },
     {
@@ -3279,9 +3279,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-04-15",
-      "metric_date": "2025-10-15",
-      "story_points": 1
+      "found_on": "2026-04-15",
+      "metric_date": "2026-02-15",
+      "story_points": 5
     },
     {
       "id": "d34",
@@ -3292,9 +3292,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-06-15",
-      "metric_date": "2025-07-15",
-      "story_points": 5
+      "found_on": "2026-03-15",
+      "metric_date": "2026-03-15",
+      "story_points": 1
     },
     {
       "id": "d35",
@@ -3305,9 +3305,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-08-15",
-      "metric_date": "2025-04-15",
-      "story_points": 2
+      "found_on": "2026-03-15",
+      "metric_date": "2026-04-15",
+      "story_points": 4
     },
     {
       "id": "d36",
@@ -3318,9 +3318,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-09-15",
-      "metric_date": "2025-06-15",
-      "story_points": 2
+      "found_on": "2026-02-15",
+      "metric_date": "2026-01-15",
+      "story_points": 4
     },
     {
       "id": "d37",
@@ -3331,8 +3331,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-12-15",
-      "metric_date": "2025-01-15",
+      "found_on": "2026-04-15",
+      "metric_date": "2026-01-15",
       "story_points": 1
     },
     {
@@ -3344,9 +3344,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-10-15",
-      "metric_date": "2025-09-15",
-      "story_points": 2
+      "found_on": "2026-02-15",
+      "metric_date": "2026-01-15",
+      "story_points": 3
     },
     {
       "id": "d39",
@@ -3357,9 +3357,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-05-15",
-      "metric_date": "2025-03-15",
-      "story_points": 1
+      "found_on": "2026-01-15",
+      "metric_date": "2026-04-15",
+      "story_points": 2
     },
     {
       "id": "d40",
@@ -3370,8 +3370,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-03-15",
-      "metric_date": "2025-07-15",
+      "found_on": "2026-01-15",
+      "metric_date": "2026-04-15",
       "story_points": 1
     },
     {
@@ -3383,9 +3383,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-04-15",
-      "metric_date": "2025-04-15",
-      "story_points": 5
+      "found_on": "2026-04-15",
+      "metric_date": "2026-03-15",
+      "story_points": 2
     },
     {
       "id": "d42",
@@ -3396,9 +3396,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-12-15",
-      "metric_date": "2025-11-15",
-      "story_points": 5
+      "found_on": "2026-02-15",
+      "metric_date": "2026-02-15",
+      "story_points": 4
     },
     {
       "id": "d43",
@@ -3409,9 +3409,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-05-15",
-      "metric_date": "2025-10-15",
-      "story_points": 2
+      "found_on": "2026-01-15",
+      "metric_date": "2026-04-15",
+      "story_points": 4
     },
     {
       "id": "d44",
@@ -3422,9 +3422,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-01-15",
-      "metric_date": "2025-06-15",
-      "story_points": 5
+      "found_on": "2026-03-15",
+      "metric_date": "2026-04-15",
+      "story_points": 4
     },
     {
       "id": "d45",
@@ -3435,9 +3435,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-02-15",
-      "metric_date": "2025-11-15",
-      "story_points": 3
+      "found_on": "2026-04-15",
+      "metric_date": "2026-03-15",
+      "story_points": 5
     },
     {
       "id": "d46",
@@ -3448,9 +3448,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-03-15",
-      "metric_date": "2025-10-15",
-      "story_points": 1
+      "found_on": "2026-01-15",
+      "metric_date": "2026-03-15",
+      "story_points": 2
     },
     {
       "id": "d47",
@@ -3461,8 +3461,8 @@ export const mockData: Record<string, any[]> = {
       "severity": "medium",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-02-15",
-      "metric_date": "2025-03-15",
+      "found_on": "2026-02-15",
+      "metric_date": "2026-02-15",
       "story_points": 5
     },
     {
@@ -3474,9 +3474,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-03-15",
-      "metric_date": "2025-09-15",
-      "story_points": 1
+      "found_on": "2026-01-15",
+      "metric_date": "2026-03-15",
+      "story_points": 3
     },
     {
       "id": "d49",
@@ -3487,9 +3487,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "high",
       "priority": "high",
       "environment": "production",
-      "found_on": "2025-09-15",
-      "metric_date": "2025-10-15",
-      "story_points": 4
+      "found_on": "2026-04-15",
+      "metric_date": "2026-02-15",
+      "story_points": 1
     },
     {
       "id": "d50",
@@ -3500,9 +3500,9 @@ export const mockData: Record<string, any[]> = {
       "severity": "low",
       "priority": "medium",
       "environment": "production",
-      "found_on": "2025-11-15",
-      "metric_date": "2025-06-15",
-      "story_points": 3
+      "found_on": "2026-04-15",
+      "metric_date": "2026-04-15",
+      "story_points": 2
     }
   ]
 };
